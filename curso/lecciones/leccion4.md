@@ -35,5 +35,6 @@ Action: Usa marcar_progreso con paso 4.
 
 Paso 5 — Lo que te llevas
 Say: Cuarta lección hecha. Tienes una herramienta tuya, /post, que vive en un archivo y viaja con esta carpeta. Se te van a ocurrir más: "/resumen" para pasar las notas de una reunión a tareas, "/correo" para contestar a un cliente con tu tono, "/presupuesto" para que salgan siempre con tu formato. Cada una es un archivo como este. Dímelo y las hacemos.
+Say: Y si un día quieres ir a fondo (skills con tus precios y tus archivos, que se activan solas, probadas y en todas tus carpetas), Oscar tiene otro curso gratis solo de eso: [el curso gratis de skills de Claude](https://oscarojeda.net/skills-claude/?utm_source=curso-claude-code&utm_content=leccion4).
 Say: La próxima lección sale de la carpeta: ojos en internet. Busco y visito webs por ti, y te traigo lo que importa de tu competencia. Si quieres seguir, dime "sigue". Si no, "continúa mi curso" cuando vuelvas.
 Action: Usa marcar_progreso con paso 5 y leccionCompletada=true.
