@@ -20,8 +20,13 @@ una persona técnica para poder construir cosas.
 
 ## Lo que vas a hacer
 
-Una hora, a tu ritmo. Todos los ejercicios giran sobre tu idea; si no la tienes, el
-curso te ofrece una para practicar.
+Entre una hora y hora y media, a tu ritmo. Todos los ejercicios giran sobre tu idea; si no la
+tienes, el curso te ofrece una para practicar.
+
+Cada lección tiene además una página en la web, con la explicación, dibujos que puedes tocar y el
+sitio donde escribes lo tuyo. Al final hay un botón que copia tus respuestas para que se las pegues
+al profesor. La primera es https://oscarojeda.net/curso-claude-code/leccion-1/. Si prefieres hacerlo
+todo en Claude Code, díselo y te pregunta él.
 
 1. **Tu puerta de entrada a un nuevo mundo.** La diferencia entre un chat y Claude Code, vista con tus propios
    archivos. Cuentas tu idea y queda escrita.
@@ -53,9 +58,9 @@ curso te ofrece una para practicar.
 ## Qué necesitas
 
 - La aplicación de Claude para Windows o Mac (https://claude.ai/download), con el plan Pro
-  (unos 20 euros al mes). Si ya la usas para chatear, ya la tienes. El curso es gratis, pero
+  (en España, 18 euros al mes, o 15 al mes pagando el año, más impuestos). Si ya la usas para chatear, ya la tienes. El curso es gratis, pero
   para trabajar con Claude Code necesitas como mínimo el plan Pro de Claude.
-- Una hora, seguida o repartida. El curso recuerda por dónde ibas.
+- Entre una hora y hora y media, seguida o repartida. El curso recuerda por dónde ibas.
 - Una idea, aunque sea vaga. Si no, el curso te ofrece una para practicar.
 - Nada más. Ni saber programar, ni la terminal, ni cuentas nuevas.
 
@@ -98,7 +103,8 @@ unipersonal pieza a pieza, sin saber programar.
 - `curso/ejemplos/`: tres notas de ejemplo para la lección 2, por si no traes material.
 - `progreso.md`: por dónde vas. Se guarda en tu carpeta, no en ningún servidor.
 
-Nada de esta carpeta se sube a internet. Es tuya.
+Nada de esta carpeta se sube a internet. Es tuya. Lo que escribes en las páginas de las lecciones se
+guarda solo en tu navegador, hasta que lo copias tú.
 
 ## Si algo falla
 
