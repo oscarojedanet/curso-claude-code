@@ -76,9 +76,6 @@ todo en Claude Code, díselo y te pregunta él.
 - Nada más. Ni saber programar, ni la terminal. En la última lección, si quieres, te creas una cuenta gratis
   para probar un conector.
 
-¿Usas otro programa de este tipo, como Codex, Grok Build o Antigravity? El curso también funciona con ellos:
-abre ahí la carpeta vacía y pega la misma frase. Cambian algunos nombres, y el profesor te los dice.
-
 ## Cómo empezar
 
 1. Abre la aplicación de Claude, pestaña **Code**, y elige una carpeta **vacía** nueva
@@ -88,7 +85,8 @@ abre ahí la carpeta vacía y pega la misma frase. Cambian algunos nombres, y el
    > Lee https://oscarojeda.net/curso-claude-code/empezar.md y sigue sus instrucciones al pie de la letra.
 
    Son unas instrucciones que le indican a Claude cómo obtener el curso para empezar a
-   impartirlo. En Windows puede que la aplicación te pida instalar Git, que es gratis.
+   impartirlo.
+   En Windows puede que la aplicación te pida instalar Git, que es gratis.
 3. Claude descarga el curso en esa carpeta y empieza la lección 1. Sin vídeos ni plataforma:
    la clase es una conversación, y lo que haces se queda guardado para ti. Para seguir otro
    día, abre Claude Code en la misma carpeta y escribe **continúa mi curso**.
@@ -113,7 +111,6 @@ unipersonal pieza a pieza, sin saber programar.
 
 - `CLAUDE.md`: lo que Claude lee al empezar. Trae al profesor (`curso/profesor.md`) y,
   desde la lección 3, tu propia memoria.
-- `AGENTS.md`: lo mismo, para los otros programas. Solo se usa uno de los dos.
 - `curso/profesor.md`: cómo da la clase el profesor (voz, reglas, qué hace y qué no).
 - `curso/lecciones/`: un guion por lección. El profesor abre solo la lección en curso.
 - `curso/ejemplos/`: tres notas de ejemplo para la lección 2, por si no traes material.
@@ -131,7 +128,7 @@ pantalla no coincide con lo que dice el curso, mándame una captura y lo arreglo
 ## Aviso
 
 “Claude Code desde cero” es un curso independiente, creado por Oscar Ojeda. No está hecho,
-patrocinado ni revisado por Anthropic, la empresa que desarrolla Claude y Claude Code, ni tiene
+patrocinado ni revisado por Anthropic, la empresa que desarrolla Claude Code, ni tiene
 ninguna relación con ella. Claude y Claude Code son marcas de Anthropic.
 
 ## Licencia

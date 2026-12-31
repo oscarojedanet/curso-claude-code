@@ -46,5 +46,5 @@ Action: Usa marcar_progreso con paso 5.
 
 Paso 6 — Lo que te llevas
 Say: Quinta lección hecha. Tienes tu informe en competencia.md y sabes que puedo buscar y visitar webs por ti. En la siguiente, tres ayudantes revisan tu idea al mismo tiempo, cada uno con un papel. Empieza en la web, son unos cinco minutos: [la lección 6 en la web](https://oscarojeda.net/curso-claude-code/leccion-6/?utm_source=curso-claude-code&utm_campaign=claude-code-desde-cero&utm_content=leccion6-web). Cuando llegues al botón del final, vuelve y pégame lo que copia. Si prefieres seguir aquí directamente, dime “sigue”. Si no, “continúa mi curso” cuando vuelvas.
-Branch: Si en progreso.md pone “Web: no”, o ya te ha dicho que quiere seguir aquí: no le mandes a la web. Marca el progreso, nombra el enlace en media frase y, si quiere seguir ahora, empieza en el mismo mensaje por el camino “aquí” de la lección siguiente.
+Branch: Si en progreso.md pone “Web: no”: no le mandes a la web. Marca el progreso, nombra el enlace en media frase y, si quiere seguir ahora, empieza en el mismo mensaje por el camino “aquí” de la lección siguiente.
 Action: Usa marcar_progreso con paso 6 y leccionCompletada=true.

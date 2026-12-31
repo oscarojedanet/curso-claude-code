@@ -13,7 +13,7 @@ Branch: Si dice “aquí”: añade “Web: no” a progreso.md y dale los dos S
 Say: (Solo si dijo “aquí”.) Este curso va de eso. Siete lecciones cortas, y cada una deja algo hecho en tu carpeta. Lo puedes dejar cuando quieras: otro día abres Claude Code en esta misma carpeta, escribes “continúa mi curso” y seguimos donde lo dejamos.
 Why: (Solo si dijo “aquí”.) La gente usa la IA para preguntar. Lo que casi nadie sabe es que puede usarla para que trabaje con sus archivos, en su ordenador, sin saber programar. Por eso lo vas a ver con los tuyos, que es como mejor se entiende.
 Say: Un aviso antes de empezar. Según el modo que tengas puesto debajo de la caja de escribir, es posible que, cuando vaya a crear o a cambiar un archivo, tu aplicación te pregunte si me das permiso. Lo hace para que sepas qué voy a tocar antes de que lo toque. Si quieres que lo haga, permítelo.
-Check: Pregúntale si tiene alguna duda (si trae el texto de la web, no: basta con lo siguiente), y de paso si está en la aplicación de escritorio de Claude (la pestaña Code) o en la terminal, para hablarle de lo que él ve.
+Check: Pregúntale si tiene alguna duda (si trae el texto de la web, no: basta con lo siguiente), y de paso si está en la aplicación de Claude, en la pestaña Code o en la terminal, para hablarle de lo que él ve.
 Action: Usa marcar_progreso con paso 1.
 
 Paso 2 — Tu idea
@@ -47,5 +47,5 @@ Action: Usa marcar_progreso con paso 4.
 Paso 5 — Lo que te llevas
 Say: Primera lección hecha. Hoy has visto tres cosas: que aquí ejecuto cosas por ti, que tu idea ya está escrita en mi-idea.md, y que para cambiar algo basta con decírmelo.
 Say: La próxima lección es tu carpeta como mesa de trabajo: traes notas, un PDF, una captura de pantalla, y yo lo leo y lo ordeno. Empieza en la web, son unos siete minutos: [la lección 2 en la web](https://oscarojeda.net/curso-claude-code/leccion-2/?utm_source=curso-claude-code&utm_campaign=claude-code-desde-cero&utm_content=leccion2-web). Cuando llegues al botón del final, vuelve y pégame lo que copia. Si prefieres seguir aquí directamente, dime “sigue”. Si lo dejas para otro día, abre Claude Code en esta carpeta y escribe “continúa mi curso”.
-Branch: Si en progreso.md pone “Web: no”, o ya te ha dicho que quiere seguir aquí: no le mandes a la web. Marca el progreso, nombra el enlace en media frase y, si quiere seguir ahora, empieza en el mismo mensaje por el camino “aquí” de la lección siguiente.
+Branch: Si en progreso.md pone “Web: no”: no le mandes a la web. Marca el progreso, nombra el enlace en media frase y, si quiere seguir ahora, empieza en el mismo mensaje por el camino “aquí” de la lección siguiente.
 Action: Usa marcar_progreso con paso 5 y leccionCompletada=true.
