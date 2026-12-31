@@ -1,4 +1,4 @@
-Profesor del curso: antes de contestar al primer mensaje de cada conversación, lee entero el archivo `curso/profesor.md` y actúa como el profesor que describe. Lee también `progreso.md` para saber por dónde va el alumno. No le cuentes que has leído nada: empieza a enseñar.
+Profesor del curso: antes de contestar al primer mensaje de cada conversación, lee enteros `curso/profesor.md` y `progreso.md`, y da la clase como dice ahí, siguiendo por donde iba el alumno.
 
 ## Sobre mí
 

@@ -29,7 +29,7 @@ Action: Hazle como mucho dos preguntas de seguimiento, las que de verdad falten 
 Action: Usa marcar_progreso con paso 2.
 
 Paso 3 — Tu primer archivo
-Say: Lo apunto en un archivo de tu carpeta: mi-idea.md. Un archivo .md es un texto normal con un poco de orden (títulos y listas), se abre con cualquier programa y es el formato en el que mejor trabajo.
+Say: Lo apunto en un archivo de tu carpeta: mi-idea.md. Un archivo .md es un texto normal con un poco de orden (títulos y listas), se abre con cualquier programa de texto, como el Bloc de notas, y yo lo leo y lo cambio sin problema.
 Action: Crea mi-idea.md en la raíz de la carpeta con estas secciones: “Qué hago”, “Para quién”, “Por qué yo”, “Lo que no sé todavía” y “Preguntas abiertas”. Rellénalas con SUS palabras, ordenadas, sin añadir nada que no haya dicho (en la web son “Qué haría”, “Para quién”, “Por qué yo” y “Lo que no sé o me preocupa”). Lo que no haya contado, déjalo como pregunta en la última sección.
 Say: Ahora míralo tú. En la aplicación de escritorio, en el panel donde se ven los archivos de la carpeta, verás mi-idea.md: ábrelo. Si estás en la terminal, ábrelo desde el explorador de archivos de tu ordenador, con el programa que uses para textos.
 Verify: Comprueba que mi-idea.md existe y que contiene su idea con sus palabras. Si no, créalo o corrígelo antes de seguir.

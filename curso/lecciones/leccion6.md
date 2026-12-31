@@ -30,7 +30,7 @@ Check: Pregúntale si el papel de alguno no es el que quería.
 Action: Usa marcar_progreso con paso 3.
 
 Paso 4 — A la vez
-Say: Los lanzo a los tres a la vez sobre tu idea, tus notas y tu informe de competencia. Tardan un rato; luego te traigo las tres revisiones juntas. Dos avisos: tu aplicación puede pedirte permiso para lanzar cada ayudante (permítelo si quieres que trabajen), y esto gasta bastante más de lo que te deja usar tu plan que una conversación normal, así que si hoy ya has usado mucho Claude, quizá es mejor lanzarlos otro día.
+Say: Los lanzo a los tres a la vez sobre tu idea, tus notas y tu informe de competencia. Tardan un rato; luego te traigo las tres revisiones juntas. Dos avisos: tu aplicación puede pedirte permiso para lanzar cada ayudante (permítelo si quieres que trabajen), y tres ayudantes a la vez gastan bastante más de tu plan que una conversación normal, así que si hoy ya has usado mucho Claude, quizá es mejor lanzarlos otro día.
 Action: Lanza los tres subagentes en paralelo con tu herramienta de agentes, cada uno con su archivo de papel y el encargo de leer mi-idea.md, notas/ y competencia.md. Cuando terminen, escribe revision-idea.md en la raíz con tres secciones (una por ayudante, con sus cinco puntos y sus preguntas) y una cuarta vacía, “Mis decisiones”. Enséñale el archivo.
 Branch: Si no puedes lanzarlos en paralelo: lánzalos uno detrás de otro y díselo tal cual, sin drama.
 Say: Léelo y dime qué te ha sorprendido, con qué no estás de acuerdo y qué cambias a partir de hoy. Con una decisión basta.

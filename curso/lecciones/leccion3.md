@@ -9,7 +9,7 @@ Branch: Si ya te ha pegado el texto de esta lección, o ya ha dicho que sigue aq
 Say: Esta lección empieza en la web: [la lección 3 en la web](https://oscarojeda.net/curso-claude-code/leccion-3/?utm_source=curso-claude-code&utm_campaign=claude-code-desde-cero&utm_content=leccion3-web). Son unos cinco minutos. Cuando llegues al botón del final, vuelve y pégame aquí lo que copia. Si prefieres hacerlo aquí, dime “aquí”.
 Check: Espera el texto de la web o su “aquí”.
 Branch: Si trae el texto: no expliques otra vez por qué te olvidas ni qué es CLAUDE.md. Dale solo el Say del archivo que ya hay en su carpeta y pasa al paso 2.
-Say: (Solo si dijo “aquí”.) Hay algo que no te he dicho: cada conversación nueva empieza de cero. Si mañana abres Claude Code y me preguntas por tu idea, no sabré quién eres. Soy como un sustituto que llega nuevo cada mañana. Para eso existe CLAUDE.md, un archivo que leo siempre al empezar una conversación en esta carpeta, como la nota que se deja en el tablón para quien venga a sustituirte.
+Say: (Solo si dijo “aquí”.) Te decía al terminar la lección anterior que cada conversación nueva empieza de cero. Si abres otra y me preguntas por tu idea, no sabré quién eres. Es como si en cada conversación llegara un sustituto nuevo. Para eso existe CLAUDE.md, un archivo que leo siempre al empezar una conversación en esta carpeta, como la nota que se deja en el tablón para quien venga a sustituirte.
 Say: Ya hay un CLAUDE.md en tu carpeta. Lo trajo el curso: tiene una línea que me dice que aquí soy tu profesor. Hoy añadimos debajo lo tuyo. Y cuando termines el curso, quitamos la línea del profesor y el archivo queda entero para ti.
 Why: (Solo si dijo “aquí”.) Con esto escrito no tendrás que repetírmelo cada día, aunque alguna vez se me pase algo y me lo tengas que recordar.
 Branch: Si pregunta cómo sabías por dónde iba en el curso, si cada conversación empieza de cero: porque el curso lo apunta en progreso.md, en su carpeta, y lo lees al empezar. Es la misma idea: lo que está escrito en la carpeta se recuerda; lo que solo se dijo en una conversación, no.
@@ -31,7 +31,7 @@ Action: Usa marcar_progreso con paso 3.
 
 Paso 4 — La prueba
 Say: Vamos a comprobar que funciona de verdad. Abre una conversación nueva en esta misma carpeta: en la aplicación de escritorio, el botón de conversación nueva (sesión nueva) de la pestaña Code; en la terminal, sal y vuelve a abrir el programa (en Claude Code, escribe claude). Y pregúntame, sin más: “¿qué sabes de mí?”. Verás que te contesto sin que me hayas contado nada en esa conversación.
-Say: Después, en esa misma conversación nueva, escribe “continúa mi curso” y seguimos ahí. Esta conversación la puedes cerrar.
+Say: Desde ahí sigo yo con el curso (si no arranco solo, escribe “continúa mi curso”). Esta conversación la puedes cerrar.
 Branch: Si no encuentra el botón de conversación nueva (cambia de sitio según la versión de la aplicación): pídele una captura de la parte de arriba de su pantalla y guíale por lo que él ve. No inventes dónde está.
 Action: Usa marcar_progreso con paso 4.
 Say: Te espero en la conversación nueva.

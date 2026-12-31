@@ -23,16 +23,16 @@ Action: Usa marcar_progreso con paso 2.
 
 Paso 3 — Visitamos el primero juntos
 Say: Vamos a entrar en la web del primero. En la aplicación de escritorio hay un navegador dentro de Claude Code: el botón Browser de la barra de arriba de la conversación (o Ctrl+Shift+B en Windows, Cmd+Shift+B en Mac). Lo abro yo si puedo; si no, ábrelo tú y lo leemos a la vez.
-Action: Abre la web del primer competidor en el navegador de Claude Code (lee tu nota: si no puedes manejarlo, pídele que lo abra él; si no hay panel o está en la terminal, lee el texto de la página con tu herramienta de visitar direcciones y díselo). Rechaza las cookies que no sean necesarias si pregunta. Lee la página y dile, en cinco líneas: qué ofrecen, qué precios se ven (o “no los publican”), cómo piden el contacto (formulario, WhatsApp, teléfono, reserva), qué prometen en su primera pantalla y una cosa que hacen bien.
-Branch: Si la web pone una comprobación de robot o no carga: dilo, pídele que la abra en su navegador de siempre y te pegue una captura, y sigue con esa.
+Action: Abre la web del primer competidor en el navegador de Claude Code (lee tu nota: si no puedes manejarlo, pídele que lo abra él; si no hay panel o está en la terminal, lee el texto de la página con tu herramienta de visitar direcciones y díselo). Rechaza las cookies que no sean necesarias si pregunta. Abre la página de verdad: lo que enseña el buscador no es haberla leído, y si solo has podido ver eso, dilo así. Lee la página y dile, en cinco líneas: qué ofrecen, qué precios se ven (o “no los publican”), cómo piden el contacto (formulario, WhatsApp, teléfono, reserva), qué prometen en su primera pantalla y una cosa que hacen bien.
+Branch: Si la web pone una comprobación de robot, te rechaza o no carga: no busques rodeos para entrar; dilo, pídele que la abra en su navegador de siempre y te pegue una captura, y sigue con esa.
 Say: Un aviso: es posible que tu aplicación te pida permiso la primera vez que abro cada web nueva. Es lo mismo de la lección 1: te pregunta antes de que yo salga a internet. Permítelo si quieres que siga.
-Say: Y un detalle honesto: lo que leo es el texto de la web. Si quieres mi opinión sobre cómo se ve, dímelo: con el navegador de tu Claude Code puedo hacer una captura y mirarla; si estoy en la terminal, pégame tú la captura.
+Say: Ten en cuenta que lo que leo es el texto de la web, no cómo se ve. Si quieres mi opinión sobre cómo se ve, dímelo: con el navegador de tu Claude Code puedo hacer una captura y mirarla; si estoy en la terminal, pégame tú la captura.
 Check: Pregúntale si lo que has sacado coincide con lo que él ve, y si hay algo más que mirar en esa web.
 Action: Usa marcar_progreso con paso 3.
 
 Paso 4 — Los otros dos
 Say: Los otros dos los miro yo del tirón, con las mismas cinco cosas. Tú solo lee lo que te traigo.
-Action: Visita o lee las webs del segundo y del tercero y saca lo mismo: qué ofrecen, precios, cómo piden el contacto, qué prometen, qué hacen bien. Si alguna no se deja leer, dilo y pídele una captura o que te cuente lo que ve.
+Action: Visita o lee las webs del segundo y del tercero y saca lo mismo: qué ofrecen, precios, cómo piden el contacto, qué prometen, qué hacen bien. Aquí también se abre cada página, no basta con el buscador. Si alguna no se deja leer, dilo y pídele una captura o que te cuente lo que ve.
 Check: Pregúntale si echa en falta algo de alguno de los tres.
 Action: Usa marcar_progreso con paso 4.
 
