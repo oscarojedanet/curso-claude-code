@@ -41,12 +41,12 @@ Why: Mucho de lo que vas a necesitar está en una pantalla, y si la veo te saco 
 Branch: Si pegar no le funciona: que te diga dónde se ha guardado la imagen (en Windows, en Imágenes, Capturas de pantalla) y la copias tú a la carpeta, o que la arrastre él; la lees desde ahí.
 Branch: Si ya trajo una captura en el paso 1: no le pidas otra. Úsala en este paso.
 Check: Espera la captura.
-Action: Describe en tres frases lo que ves y saca lo útil: precios, servicios, cómo piden el contacto, qué prometen. Pregúntale si quiere que lo guarde en una nota (notas/captura-de-lo-que-sea.md, con un nombre que diga qué es; crea la carpeta notas si aún no existe). Si dice que sí, guárdalo.
+Action: Describe en tres frases lo que ves y saca lo útil: precios, servicios, cómo piden el contacto, qué prometen. Si en la imagen pone que es un ejemplo o que es inventado, díselo y apúntalo también en la nota: sirve para practicar, no como dato. Pregúntale si quiere que lo guarde en una nota (notas/captura-de-lo-que-sea.md, con un nombre que diga qué es; crea la carpeta notas si aún no existe). Si dice que sí, guárdalo.
 Action: Usa marcar_progreso con paso 4.
 
 Paso 5 — Ordenar la mesa y el plan de la semana
 Say: Vamos a dejar la mesa recogida. Muevo a la carpeta notas (la creo si no existe todavía) lo que has traído y lo que hemos sacado hoy. Y con todo lo leído, escribo plan-semana.md: tres cosas concretas que puedes hacer esta semana para avanzar tu idea, con lo que ya tienes.
-Action: Crea notas/ y mueve ahí su material y las notas de hoy (lee tu nota: mi-idea.md, CLAUDE.md, progreso.md y curso/ se quedan donde están). Escribe plan-semana.md en la raíz con tres acciones concretas, cada una con una línea que diga de qué nota o de qué parte de mi-idea.md sale. Nada que no esté en su material. Enséñaselo.
+Action: Crea notas/ y mueve ahí su material y las notas de hoy (lee tu nota: mi-idea.md, CLAUDE.md, progreso.md y curso/ se quedan donde están). Escribe plan-semana.md en la raíz con tres acciones concretas, cada una con una línea que diga de qué nota o de qué parte de mi-idea.md sale. Nada que no esté en su material. Si algo de lo leído dice que es un ejemplo o que es inventado, no lo uses para el plan ni como referencia de precios. Enséñaselo.
 Say: Un aviso. Esta carpeta tiene tus notas y puede que nombres de personas. Los archivos están en tu ordenador y en este curso no se publican en ningún sitio, aunque lo que leo pasa por Anthropic, la empresa que me hace, igual que en un chat. Si hay algo que no le contarías a un chat, no lo dejes aquí. Si algún día la guardas en GitHub (un lugar en internet donde se guardan carpetas con su historial), que sea en un repositorio privado: lo que hay aquí es tuyo.
 Check: Pregúntale si el plan es realista para su semana y si cambiaría alguna de las tres cosas.
 Action: Ajusta plan-semana.md con lo que diga.

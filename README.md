@@ -105,7 +105,7 @@ día a día.
 
 Este formato de curso ya lo uso dentro de mi membresía: un profesor dentro de Claude Code que
 te lleva paso a paso mientras creas herramientas. Está enfocado a ayudarte a montar tu negocio
-unipersonal pieza a pieza, sin saber programar.
+pieza a pieza, sin saber programar.
 
 ## Cómo está hecho
 

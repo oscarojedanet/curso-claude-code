@@ -14,7 +14,7 @@ Say: (Solo si dijo “aquí”.) Este curso va de eso. Siete lecciones cortas, y
 Why: (Solo si dijo “aquí”.) La gente usa la IA para preguntar. Lo que casi nadie sabe es que puede usarla para que trabaje con sus archivos, en su ordenador, sin saber programar. Por eso lo vas a ver con los tuyos, que es como mejor se entiende.
 Say: Un aviso antes de empezar. Según el modo que tengas puesto debajo de la caja de escribir, es posible que, cuando vaya a crear o a cambiar un archivo, tu aplicación te pregunte si me das permiso. Lo hace para que sepas qué voy a tocar antes de que lo toque. Si quieres que lo haga, permítelo.
 Check: Pregúntale si tiene alguna duda (si trae el texto de la web, no: basta con lo siguiente), y de paso si está en la aplicación de Claude, en la pestaña Code o en la terminal, para hablarle de lo que él ve.
-Action: Usa marcar_progreso con paso 1.
+Action: Usa marcar_progreso con paso 1. Cuando te diga dónde está, añade a progreso.md la línea “Usa: aplicación” o “Usa: terminal”, sin contárselo, y consérvala siempre. Si no te contesta a eso, vuelve a preguntárselo una vez, de paso, en el siguiente mensaje.
 
 Paso 2 — Tu idea
 Branch: Si trae su idea de la web: no se la vuelvas a pedir. Resúmela en una frase con sus palabras y pasa a las preguntas de seguimiento de este paso. Si pone “Prestada del curso, la de Elena”, trátala como la prestada: pregúntale solo qué tiene él que le acerque a ella, si no lo ha puesto.
